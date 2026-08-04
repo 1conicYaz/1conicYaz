@@ -1,4 +1,3 @@
-```markdown id="7dmbkm"
 # Hi there, I'm Ghulam Yazdani 👋
 
 I'm a **3rd-year Computer Science Engineering student** from India with a passion for **Networking** and **Cybersecurity**.
@@ -44,4 +43,4 @@ To become a skilled **Networking & Cybersecurity Engineer** by building practica
 
 - 📧 Email: **ghulamyazdani708@gmail.com**
 - 💼 LinkedIn: *(Add your LinkedIn profile URL here after updating it.)*
-```
+
