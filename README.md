@@ -42,5 +42,5 @@ To become a skilled **Networking & Cybersecurity Engineer** by building practica
 ## 📫 Connect With Me
 
 - 📧 Email: **ghulamyazdani708@gmail.com**
-- 💼 LinkedIn: *(Add your LinkedIn profile URL here after updating it.)*
+- 💼 LinkedIn: *www.linkedin.com/in/ghulam-yazdani-a14954427*
 
